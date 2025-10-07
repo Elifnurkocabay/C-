@@ -1,0 +1,61 @@
+using System;
+
+public class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("1.sayıyı giriniz: ");
+        double sayi1 = double.Parse(Console.ReadLine());
+        Console.WriteLine("2.sayıyı giriniz: ");
+        double sayi2 = double.Parse(Console.ReadLine());
+        Console.WriteLine("\nYapmak istediğiniz işlemi seçiniz: ");
+        Console.WriteLine("1.işlem Toplama");
+        Console.WriteLine("2.işlem Çıkarma");
+        Console.WriteLine("3.işlem Çarpma");
+        Console.WriteLine("4.işlem Bölme");
+        Console.WriteLine("Seçimin: ");
+
+        int secim = int.Parse(Console.ReadLine());
+        double sonuc = 0;
+        switch (secim)
+        {
+            case 1:
+                sonuc = Topla(sayi1, sayi2);
+                break;
+            case 2:
+                sonuc = Cikar(sayi1, sayi2);
+                break;
+            case 3:
+                sonuc = Carp(sayi1, sayi2);
+                break;
+            case 4:
+                sonuc = Bol(sayi1, sayi2);
+                break;
+            default:
+
+
+
+                return;
+        }
+        Console.WriteLine("\nSonuç: " + sonuc);
+    }
+        static double Topla(double a, double b)
+        {
+            return a + b;
+        }
+        static double Cikar(double a, double b)
+        {
+            return a - b;
+        }
+        static double Carp(double a, double b)
+        {
+            return a * b;
+        }
+        static double Bol(double a, double b)
+        {
+            return a / b;
+        }
+    
+
+
+}
